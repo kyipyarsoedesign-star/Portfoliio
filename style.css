@@ -1,0 +1,279 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --text-color :#213448;
+    --nav-color :#547792;
+    --btn-color :#94B4C1;
+    --bg-color :#EAE0CF;
+   
+}
+
+body{
+    background-color: bisque;
+}
+
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    box-shadow: -6px 8px 13px -13px rgba(66, 68, 90, 1);
+
+    width: 100%;
+    height: 55px;
+    background-color: var(--nav-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+img{
+    width: 7%;
+    height: 95%;
+    
+}
+
+nav ul{
+    width: 400px;
+    height: 50px;
+    
+    list-style-type: none;
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: bisque;
+    font-size: 1.2rem;
+
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+
+nav ul li a:hover{
+    background-color: var(--btn-color);
+    color:black;
+}
+
+/* nav bar */
+
+/* home section */
+#home{
+    width: 100%;
+    height: 350px;
+    
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#home div{
+    width: 600px;
+    height: 80%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+}
+
+#home div h1{
+    font-size: 3rem;
+    color: var(--text-color);
+}
+
+#home div span{
+    font-size: 1.5rem;
+    color: var(--text-color);
+}
+
+#home div button{
+    border: none;
+    color: var(--text-color);
+    font-size: 1.2rem;
+    padding: 10px 15px;
+    background-color: var(--btn-color);
+    border-radius: 10px;
+}
+
+#home div button:hover{
+    opacity: 0.8;
+}
+/* home section end */
+
+/* profile */
+#profile{
+    width: 100%;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#profile .profile{
+    width: 80%;
+    height: 90%;
+   display: flex;
+   justify-content: space-evenly;
+   align-items: center;
+   flex-direction: column;
+}
+
+#profile .profile h2{
+    font-size: 2rem;
+    color: var(--text-color);
+}
+
+#profile .profile .aboutMe{
+    width: 85%;
+    height: 70%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#profile .profile .aboutMe img{
+    width: 18%;
+    height: 100%;
+    border-radius: 50%;
+    border: 10px solid var(--btn-color);
+}
+
+#profile .profile .aboutMe p{
+    width: 60%;
+    color: var(--text-color);
+    font-size: 1.3rem;
+    text-align: center;
+    line-height: 30px;
+}
+
+/* profile end */
+
+/* Skill */
+#skill{
+    width: 100%;
+    height: 750px;
+    background-color: bisque;
+    ;
+
+    display: flex;
+    flex-direction: column;
+    justify-content:space-evenly ;
+    align-items: center;
+}
+
+#skill .firstbox, .secondbox{
+    width: 80%;
+    height: 250px;
+    /* background-color: aquamarine; */
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#skill .firstbox .text, .secondbox .text{
+    width: 400px;
+    height: 100%;
+    background-color: var(--btn-color); 
+    border-radius: 3%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: 0.5s;
+}
+
+.text ul{
+    width: 90%;
+    height: 80%;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: start;
+    flex-direction: column;
+    font-size: 1.1em;
+}
+
+.text:hover{
+box-shadow: -6px 8px 24px 0px rgba(66, 68, 90, 1);
+}
+
+/* skill end */
+
+/* contact start */
+#contact{
+    width: 100%;
+    height: 300px;
+    background-color: bisque;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#contact .contactText{
+    width: 350px;
+    height: 250px;
+    color: var(--text-color);
+    font-size: 1.1rem;
+    /* background-color: bisque; */
+}
+
+#contact .contactText table tr td:hover{
+    color: var(--btn-color);
+    cursor: pointer;
+}
+
+#contact .contactMap{
+    width: 400px;
+    height: 200px;
+    background-color: bisque;
+}
+
+.contactMap iframe{
+    width: 100%;
+    height: 100%;
+}
+
+footer{
+    width: 100%;
+    height: 40px;
+    background-color: var(--btn-color);
+    line-height: 35px;
+    text-align: center;
+}
+
+@media (max-width:768px){
+     nav{
+        justify-content: center;
+    }
+    nav img{
+        display: none;
+    } 
+
+    #home{
+        height: 400px;
+        text-align: center;
+        line-height: 60px;
+        margin-top: 50px;
+    }
+
+    #profile{
+        height: 300px;
+    }
+
+    #profile.profile.aboutMe{
+        font-size: 1rem;
+        width: 400px;
+        flex-direction: column;
+    }
+
+    
+}
